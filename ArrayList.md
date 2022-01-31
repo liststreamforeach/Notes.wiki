@@ -7,6 +7,9 @@ ArrayList is a generic class, so you can parameterize it with any type you want 
 
 It is good practice to use generic interface List as a variable type, because it decouples it from a particular implementation. see 2.
 
+***
+
+
 ### Constructors
 
         1. Reference type is same as object type which is ArrayList 
@@ -24,6 +27,8 @@ It is good practice to use generic interface List as a variable type, because it
         5. Constructor accepting collection
         Collection<Integer> numberCollection = IntStream.range(0,10).boxed().collect(Collectors.toList());
         List<Integer> list = new ArrayList<>(numberCollection);
+
+***
 
 
 ### Methods
@@ -54,3 +59,24 @@ remove() returns element value which got removed<br>
 Find index of a value or find last index of a value <br>
 `list.indexOf(5);`<br>
 `list.lastIndexOf(5);`
+
+***
+
+### Iterating over List
+
+**Iterator**
+
+`Iterator<Integer> iterator = list.iterator();`<br>
+  `while(iterator.hasNext()){`<br>
+        `System.out.print(iterator.next());`<br>
+  `}`<br>
+
+**ListIterator**
+
+ListIterator can be used for backward traversal using `hasPrevious() and previous()`<br>
+We can provide a starting position which in this case is the end of the List<br>
+
+`ListIterator<Integer> listIterator = list.listIterator(list.size());`<br>
+        `while(listIterator.hasPrevious()){`<br>
+            `System.out.print(listIterator.previous());`<br>
+        `}`<br>
