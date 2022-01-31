@@ -28,7 +28,7 @@ It is good practice to use generic interface List as a variable type, because it
 
 ### Methods
 
-**Add**
+**Add an element**
 
 Add element to the end of the list - <br>
 `list.add(5);`
@@ -38,13 +38,19 @@ Add element to a specific position/index -<br>
 
 add() method returns boolean<br>
 
-**Get**<br>
+**Get an element**<br>
 Get method returns the value at the index<br>
 `list.get(int index)`<br>
 `list.get(0);`
 
-**Remove**
+**Remove an element**
 
 Remove method removes an element from provided index location<br>
 `list.remove(0); - removes first element of the list`<br>
 remove() returns element value which got removed<br>
+
+**Search an Element**
+
+Find index of a value or find last index of a value <br>
+`list.indexOf(5);`<br>
+`list.lastIndexOf(5);`
