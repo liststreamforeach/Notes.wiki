@@ -80,3 +80,16 @@ We can provide a starting position which in this case is the end of the List<br>
         `while(listIterator.hasPrevious()){`<br>
             `System.out.print(listIterator.previous());`<br>
         `}`<br>
+
+### Collections Utility methods (java.util.Collections)-
+
+`1. Collections.min(list);`<br>
+`2. Collections.max(list);`<br>
+`3. Collections.sort(list);`<br>
+`4. Collections.reverse(list);`<br>
+`5. Collections.swap(list, int i, int j); - i,j are index`<br>
+
+### How to print all elements of list 
+
+`list.stream().foreach(System.out::print);`<br>
+`list.stream().distinct().foreach(System.out::print);`
